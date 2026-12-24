@@ -23,15 +23,15 @@ Sunday                   107 commits         ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀�
 
 ```text
 💬 Programming Languages: 
-AL                       2 hrs 34 mins       ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿   100.00 % 
+AL                       2 hrs 28 mins       ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 8 mins (44.06%)
+⏱ AI Coding Time: 1 hr 8 mins (45.85%)
 
-✍️ 3 lines written by AI, 259 lines written by hand (1.15% AI-written)
+✍️ 3 lines written by AI, 251 lines written by hand (1.18% AI-written)
 
 🔤 199,071 Input Tokens, 46,407 Output Tokens
 
@@ -43,10 +43,10 @@ GPT                      3 lines             ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿�
 Code                     0 lines             ⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 1.15% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 1.18% of written lines came from AI
 📝 Concise Prompter — average 313 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🔍 Hands-On Reviewer — 99.12% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 99.09% of changed lines were hand-edited
 ```
 
 
